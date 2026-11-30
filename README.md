@@ -58,16 +58,16 @@
 ### 📺 Latest AWS News
 
 <!-- AWS-NEWS:START -->
+- [AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity](https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/)
+- [AWS Quick now catches what changes in your work and follows up the way you would &lpar;Preview&rpar;](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities/)
+- [New features for AWS Quick include Kiro integration and a shared license](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/)
+- [Find, buy, and pull premium container content on Amazon ECR Public](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ecr-public-premium-content)
 - [AWS Glue Data Catalog now supports built-in lineage for data and AI assets](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-lineage/)
 - [AWS Certificate Manager announces Essentials and Pro plans](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-certificate-manager-essentials-pro-plans/)
 - [AWS Glue now offers AWS Graviton-based workers, delivering up to 34% lower costs](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-graviton-processors-lower-costs/)
 - [AWS Glue 6.1 delivers up to 40% lower costs with built-in lineage, system tables, and improved Iceberg materialized views](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-61-lower-costs-lineage-iceberg/)
 - [Amazon OpenSearch Service now supports trillion-scale vector search with fast, accurate results](https://aws.amazon.com/about-aws/whats-new/2026/11/opensearch-trillion-scale-vectors/)
 - [Amazon S3 Files now supports mounting from agents outside your VPC](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-files-mount-agents-outside-vpc/)
-- [AWS Glue Data Catalog adds Snowflake and Databricks integrations for search and query](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-third-party-catalog-integrations/)
-- [AWS Glue Data Catalog now supports automatic metadata ingestion, annotation, and semantic search for your datasets](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-glue-data-catalog-semantic-search/)
-- [AWS simplifies trusted identity propagation &lpar;TIP&rpar; and extends it to IAM federation across analytics and storage](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-analytics-and-storage/)
-- [Amazon S3 now supports setting S3 Intelligent-Tiering as the default storage class](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-intelligent-tiering-default-storage-class/)
 <!-- AWS-NEWS:END -->
 
 ➡️ [more aws news...](https://aws.amazon.com/about-aws/whats-new/)

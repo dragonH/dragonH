@@ -58,16 +58,16 @@
 ### 📺 Latest AWS News
 
 <!-- AWS-NEWS:START -->
-- [AWS Interconnect - last mile is now generally available with AT&amp;T](https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/)
-- [Amazon EBS announces Adaptive Volumes that charge for the storage you use, not the volume size you provision](https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-adaptive-volumes)
-- [Amazon EBS now supports multi-Availability Zone volumes](https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-multi-az-volumes)
-- [AWS Elastic Disaster Recovery now supports Amazon EBS multi-AZ volumes](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-drs-supports-ebs-multi-az/)
-- [Reintroducing AWS Amplify for web apps that go live in under a minute](https://aws.amazon.com/about-aws/whats-new/2026/11/reintroducing-aws-amplify-for-web-apps/)
-- [Amazon EBS adds TRIM support for all volume types to reduce snapshot storage costs](https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-trim-command-all-volume-types/)
-- [AWS Transform now supports EBS Adaptive Volumes](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-transform-ebs-adaptive-volumes/)
-- [AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity](https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/)
-- [AWS Quick now catches what changes in your work and follows up the way you would &lpar;Preview&rpar;](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities/)
-- [New features for AWS Quick include Kiro integration and a shared license](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-kiro-integration-shared-license/)
+- [Amazon Bedrock AgentCore harness now supports Amazon Ergo](https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-harness-amazon-ergo/)
+- [Announcing AWS Assurance, an AI-powered compliance service for continuous monitoring and audit readiness](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/)
+- [Introducing AWS Continuum for software supply chain &lpar;Preview&rpar;](https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/)
+- [AWS Agent Registry now includes fleet view for centralized agent governance](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/)
+- [Amazon Bedrock AgentCore runtime now supports Strands Box](https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-runtime-strands-box/)
+- [Amazon Bedrock AgentCore adds cost visibility for every agent and fleet, plus lower-cost evaluations](https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-agent-fleet-cost-visibility/)
+- [Amazon Ergo open weight foundation model is now available on Amazon Bedrock](https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/)
+- [Claude Managed Agents for Amazon Bedrock is now available in preview](https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/)
+- [Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol &amp; GPT-6 Luna from OpenAI are now available on Amazon Bedrock](https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/)
+- [Amazon Bedrock AgentCore now brings third-party guardrails to AgentCore policy](https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/)
 <!-- AWS-NEWS:END -->
 
 ➡️ [more aws news...](https://aws.amazon.com/about-aws/whats-new/)

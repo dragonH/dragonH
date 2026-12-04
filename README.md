@@ -62,10 +62,10 @@
 - [AWS Ops Agent code change risk analysis is now generally available](https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/)
 - [Announcing database branching for Amazon Aurora PostgreSQL &lpar;Preview&rpar;](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/)
 - [AWS Ops Agent for FinOps &lpar;Preview. Formerly known as AWS FinOps Agent&rpar; now works across your AWS Organization](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-finops/)
-- [AWS Ops Agent integrates with Well-Architected optimization](https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/)
-- [AWS Ops Agent  adds constellations for cross-team incident response](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/)
 - [Announcing database cluster groups for Amazon Aurora MySQL &lpar;Preview&rpar;](https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/)
 - [AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/)
+- [AWS Ops Agent  adds constellations for cross-team incident response](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/)
+- [AWS Ops Agent integrates with Well-Architected optimization](https://aws.amazon.com/about-aws/whats-new/2026/12/well-architected-optimization/)
 - [AWS Ops Agent adds directed mitigation plans to speed up incident response](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-directed-mitigation-plans/)
 - [Announcing data groups to simplify multi-tenancy in Amazon Aurora &lpar;Preview&rpar;](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-aurora-data-groups/)
 <!-- AWS-NEWS:END -->

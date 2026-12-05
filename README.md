@@ -58,6 +58,7 @@
 ### 📺 Latest AWS News
 
 <!-- AWS-NEWS:START -->
+- [AWS Interconnect - last mile is now generally available with Megaport](https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/)
 - [AWS Cloud WAN now supports Policy Dry Run](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cloud-wan-policy-dry-run/)
 - [AWS Ops Agent code change risk analysis is now generally available](https://aws.amazon.com/about-aws/whats-new/2026/12/ops-agent-code-change-analysis/)
 - [Announcing database branching for Amazon Aurora PostgreSQL &lpar;Preview&rpar;](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/)
@@ -67,7 +68,6 @@
 - [Announcing database cluster groups for Amazon Aurora MySQL &lpar;Preview&rpar;](https://aws.amazon.com/about-aws/whats-new/2026/12/announcing-database-cluster-groups-amazon-aurora-mysql-preview/)
 - [AWS Ops Agent adds expertise for networking, AI, FinOps, and architecture](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-adds-domain-expertise/)
 - [AWS Ops Agent  adds constellations for cross-team incident response](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/)
-- [AWS CodeDeploy agent now supports macOS](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-codedeploy-agent-now-supports-macos/)
 <!-- AWS-NEWS:END -->
 
 ➡️ [more aws news...](https://aws.amazon.com/about-aws/whats-new/)

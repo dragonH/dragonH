@@ -58,6 +58,7 @@
 ### 📺 Latest AWS News
 
 <!-- AWS-NEWS:START -->
+- [Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3)
 - [AWS Quick is now available in the South America &lpar;São Paulo&rpar; Region](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-in-south-america-sao-paulo-region/)
 - [AWS Quick is now available in the Asia Pacific &lpar;Mumbai&rpar; Region](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-asia-pacific-mumbai-region/)
 - [AWS Quick is now available in the Europe &lpar;Paris&rpar; Region](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-europe-paris-region/)
@@ -66,8 +67,7 @@
 - [AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/)
 - [Route 53 Resolver endpoints is now  available on Second Generation Outpost](https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/)
 - [Amazon SES introduces Autonomous Replies to enable AI-powered email conversations](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/)
-- [Amazon CloudFront VPC origins now support NLBs with TLS listeners](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-cloudfront-vpc-origins-nlb-tls/)
-- [You can now talk with AWS Quick &lpar;Preview&rpar;](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-talk-preview/)
+- [Amazon Aurora DSQL now supports point-in-time recovery](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-point-in-time-recovery/)
 <!-- AWS-NEWS:END -->
 
 ➡️ [more aws news...](https://aws.amazon.com/about-aws/whats-new/)

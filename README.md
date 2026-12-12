@@ -58,16 +58,16 @@
 ### 📺 Latest AWS News
 
 <!-- AWS-NEWS:START -->
+- [OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock](https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/)
+- [Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/)
+- [Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/)
+- [Amazon S3 Vectors now supports server access logging](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-vectors-server-access-logging/)
+- [AWS Network Load Balancer now supports QUIC Connection ID Encryption](https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/)
+- [AWS Sign-In now supports interface VPC endpoints in AWS GovCloud &lpar;US&rpar; Regions](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-sign-in-vpc-govcloud-us/)
+- [AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager](https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/)
 - [Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3)
 - [AWS Quick is now available in the South America &lpar;São Paulo&rpar; Region](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-in-south-america-sao-paulo-region/)
 - [AWS Quick is now available in the Asia Pacific &lpar;Mumbai&rpar; Region](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-asia-pacific-mumbai-region/)
-- [AWS Quick is now available in the Europe &lpar;Paris&rpar; Region](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-europe-paris-region/)
-- [AWS Advanced Rust Driver Wrapper is generally available](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-rust-driver-wrapper-ga/)
-- [Amazon Neptune announces NeptuneMemory, open source persistent memory for AI agents](https://aws.amazon.com/about-aws/whats-new/2026/12/neptunememory-amazon-neptune/)
-- [AWS Marketplace now supports Tax collection and self-service tax management for sellers in Colombia](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-marketplace-colombia-tax-collection/)
-- [Route 53 Resolver endpoints is now  available on Second Generation Outpost](https://aws.amazon.com/about-aws/whats-new/2026/12/route-53-resolver-outpost-gen-2/)
-- [Amazon SES introduces Autonomous Replies to enable AI-powered email conversations](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-autonomous-replies/)
-- [Amazon Aurora DSQL now supports point-in-time recovery](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-point-in-time-recovery/)
 <!-- AWS-NEWS:END -->
 
 ➡️ [more aws news...](https://aws.amazon.com/about-aws/whats-new/)

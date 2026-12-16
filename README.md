@@ -58,16 +58,16 @@
 ### 📺 Latest AWS News
 
 <!-- AWS-NEWS:START -->
+- [Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/)
+- [AWS Security Hub now includes core capabilities at no additional charge](https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/)
+- [Amazon DynamoDB caching is now available in the AWS European Sovereign Cloud](https://aws.amazon.com/about-aws/whats-new/2026/12/dynamodb-caching-eusc/)
 - [AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/)
 - [AWS Private CA now supports synchronous issuance and higher request rates](https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance/)
 - [Amazon Connect Customer now provides APIs to manage agent time-off requests and balances](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-api/)
 - [Amazon Connect Customer now provides an event stream for agent time-off events](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-time-off-event-stream/)
+- [AWS Quick extends trusted identity propagation to IAM-federated users](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-extends-trusted-identity-propagation-iam-federated-users/)
 - [Amazon Connect Customer now supports automated evaluations in two new AWS Regions](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-automated-evaluations-new-aws-regions/)
 - [AWS Direct Connect announces new location near Santiago, Chile](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-direct-connect-santiago-scala/)
-- [AWS Deadline Cloud now supports multi-region fleets](https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-multi-region-fleets/)
-- [AWS Cost Categories now supports Amazon Bedrock product attributes](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cost-categories-amazon-bedrock/)
-- [AWS Marketplace now supports seller tax management in AWS Partner Central](https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-tax-mgmt-partner-central/)
-- [Amazon Bedrock now supports Claude Haiku 5.5 through India geographic cross-Region inference](https://aws.amazon.com/about-aws/whats-new/2026/12/bedrock-claude-haiku-india-cris/)
 <!-- AWS-NEWS:END -->
 
 ➡️ [more aws news...](https://aws.amazon.com/about-aws/whats-new/)

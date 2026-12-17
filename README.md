@@ -58,16 +58,16 @@
 ### 📺 Latest AWS News
 
 <!-- AWS-NEWS:START -->
+- [Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/)
+- [Amazon MWAA Provisioned environments now available in AWS GovCloud &lpar;US&rpar;](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/)
+- [AWS announces Payment Threshold to help customers anticipate unexpected charges](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payment-threshold/)
+- [Amazon WorkSpaces Applications adds storage connector re-authentication](https://aws.amazon.com/about-aws/whats-new/2026/12/appstream-2-0-storage-re-authentication/)
+- [Amazon SES now helps identify auto-replies in event notifications](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-adds-autoreply-event/)
+- [AWS Partner Central now supports AWS Marketplace disbursement settings](https://aws.amazon.com/about-aws/whats-new/2026/12/partner-central-disbursement-settings/)
 - [AWS Identity and Access Management launches Cross Organization Delegation and Access](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/)
+- [Amazon EC2 High Memory U7i instances now available in AWS Asia Pacific &lpar;Thailand&rpar; region](https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-u7i-instances-thailand/)
 - [Amazon Aurora DSQL now supports savepoints](https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/)
 - [Amazon FSx for OpenZFS now supports up to 16x more volumes per file system and up to 20x more user and group quotas per volume](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-openzfs-higher-volumes-and-user-group-quotas/)
-- [Amazon WorkSpaces Applications introduces WorkSpaces network optimization](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-workspaces-applications-network-optimization/)
-- [Amazon EC2 M8a instances now available in the Europe &lpar;Stockholm&rpar; Region](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/)
-- [Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/)
-- [Amazon RDS for MariaDB supports MariaDB minor version 10.11.20, 11.4.14, 11.8.10, and 12.3.4](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mariadb-community-versions/)
-- [Amazon ElastiCache now supports Valkey 9.2](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-elasticache-valkey-9-2/)
-- [Amazon RDS simplifies encryption changes and cross-account snapshot restores](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-simplifies-encryption-changes-cross-account-snapshot-restores/)
-- [Amazon ECS Managed Instances now supports configuring Amazon EBS volume type, IOPS, and throughput](https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-managed-instance-ebs-configuration/)
 <!-- AWS-NEWS:END -->
 
 ➡️ [more aws news...](https://aws.amazon.com/about-aws/whats-new/)

@@ -58,16 +58,16 @@
 ### 📺 Latest AWS News
 
 <!-- AWS-NEWS:START -->
+- [Amazon EC2 G7 instances now available in AWS GovCloud &lpar;US-West&rpar; Region](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/)
+- [Amazon EC2 G7 instances now available in additional Regions](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/)
+- [AWS Lambda durable functions now supports stopping executions in bulk](https://aws.amazon.com/about-aws/whats-new/2026/12/lambda-bulk-stop-executions/)
+- [AWS Clean Rooms supports larger worker types up to 32 vCPU for PySpark](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark/)
+- [Amazon Connect Customer Global Resiliency now moves customer first callbacks to linked AWS Region during a region switch](https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-global-resiliency-customer-first-callback)
+- [Amazon SES now supports automatic domain verification with Domain Connect](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/)
+- [AWS WAF introduces granular IP category labels for anonymization sources](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/)
+- [SageMaker AI Inference Recommendations adds numeric performance targets](https://aws.amazon.com/about-aws/whats-new/2026/12/sagemaker-ai-performance-targets/)
+- [Amazon RDS for Oracle now supports the December 2026 Monthly Recommended Patch](https://aws.amazon.com/about-aws/whats-new/2026/12/rds-oracle-december-2026-mrp/)
 - [Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster](https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/)
-- [AWS CloudFormation introduces stack alias to simplify stack renaming](https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/)
-- [Amazon Connect expands Answering Machine Detection to all outbound calls](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection/)
-- [Amazon Connect Customer now provides visibility into AI agent traces and flow logs for self-service chat](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-visibility-ai-agents-self-service-chat-traces-flow-logs/)
-- [Amazon EVS now supports i7ie.metal-24xl instances and introduces the Amazon EVS Sizer](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-evs-i7ie-metal-24xl-sizer/)
-- [Amazon MWAA Provisioned environments now available in AWS GovCloud &lpar;US&rpar;](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-mwaa-provisioned-aws-govcloud/)
-- [Amazon CloudWatch now supports AWS Config configuration items](https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-aws-config-items/)
-- [Amazon S3 server access logs now support field selection through Amazon CloudWatch](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-server-access-logs-field-selection-cloudwatch)
-- [AWS announces Payment Threshold to help customers anticipate unexpected charges](https://aws.amazon.com/about-aws/whats-new/2026/11/aws-payment-threshold/)
-- [Announcing database cluster groups for Amazon Aurora PostgreSQL &lpar;Preview&rpar;](https://aws.amazon.com/about-aws/whats-new/2026/12/database-cluster-groups-aurora-postgresql-preview)
 <!-- AWS-NEWS:END -->
 
 ➡️ [more aws news...](https://aws.amazon.com/about-aws/whats-new/)

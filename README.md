@@ -67,7 +67,7 @@
 - [AWS Clean Rooms supports larger worker types up to 32 vCPU for PySpark](https://aws.amazon.com/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark/)
 - [Amazon Connect Customer Global Resiliency now moves customer first callbacks to linked AWS Region during a region switch](https://aws.amazon.com/about-aws/whats-new/2026/12/connect-customer-global-resiliency-customer-first-callback)
 - [Amazon RDS for Db2 now supports major version upgrades to Db2 12.1](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-db2-major-version-upgrade)
-- [Amazon VPC IPAM policies now support Network Load Balancers](https://aws.amazon.com/about-aws/whats-new/2026/12/vpc-ipam-policies-support-nlb/)
+- [Amazon SES now supports automatic domain verification with Domain Connect](https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-domain-connect/)
 <!-- AWS-NEWS:END -->
 
 ➡️ [more aws news...](https://aws.amazon.com/about-aws/whats-new/)
